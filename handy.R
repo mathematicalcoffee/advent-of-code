@@ -2,8 +2,8 @@ library(xml2)
 library(httr)
 library(stringi)
 
-INPUT_URL_FORMAT <- "https://adventofcode.com/2025/day/%i/input"
-QUESTION_URL_FORMAT <- "https://adventofcode.com/2025/day/%i"
+INPUT_URL_FORMAT <- "https://adventofcode.com/2026/day/%i/input"
+QUESTION_URL_FORMAT <- "https://adventofcode.com/2026/day/%i"
 COOKIE <- readLines("../AOC_SESSION_TOKEN")[1] # brittle...
 options(digits=20) # printing long ints
 
