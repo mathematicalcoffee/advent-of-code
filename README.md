@@ -14,6 +14,7 @@ Pictures from past years (scroll down)
 |  01 | Should have done it in Excel |
 |  02 | Easy but my brain is soooo rusty, that's embarassing. 1-based indices suck too but that was not enough excuse. |
 |  03 | I found this quite hard. I initially cheesed it (with graph theory - cool idea but defs overkill) and it took me until much later to think my way through to a cleaner solution. |
+|  04 | I think this is the first time in history where my part 1 solution was smart enough to serve for part 2 :O |
 
 ### Day 3
 
@@ -25,3 +26,6 @@ Part 1
 Part 2
 ![part 2](./2026/03/day3-part2.png)
 
+### Day 4
+
+![part 2](./2026/04/day4-part2.png)
