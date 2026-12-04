@@ -221,6 +221,27 @@ library(ggplot2)
 style_base <- list(theme_minimal())
 matrix_style_base <- c(style_base, scale_y_reverse(), coord_fixed())
 
+library(paletteer) # excellent package, new to me
+
+# get the name of a random discrete palettte
+# e.g.:  cols=paletteer_d(rand_palette_d(), n=N, type="continuous"),
+# A nice kind of rainbow: 'Redmonder::qMSOStd'
+rand_palette_d <- function () {
+  idx <- sample(nrow(palettes_d_names), 1)
+  rand_pal <- paste0(palettes_d_names$package[idx], "::", palettes_d_names$palette[idx])
+  # print(rand_pal)
+  rand_pal
+}
+
+darker <- function (cols, f=0.7) {
+  adjustcolor(cols, red.f=f, green.f=f, blue.f=f)
+}
+
+alpha <- function (cols, f=0.7) {
+  adjustcolor(cols, alpha.f=f)
+}
+
+
 # ----- grid? ------ #
 RIGHT <- 1
 LEFT <- 2
